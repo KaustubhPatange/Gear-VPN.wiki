@@ -1,8 +1,9 @@
 ## Table of contents
 
 - **General**
+  - [Does the app/server log VPN data?](#q-does-the-appserver-log-vpn-data)
+  - [What is difference between free & paid servers?](#q-what-is-difference-between-free--paid-servers)
   - [Why some of the servers does not work, connect?](#q-why-some-of-the-servers-does-not-work-connect)
-  - [Why ]()
 
 ### Q. Does the app/server log VPN data?
 
