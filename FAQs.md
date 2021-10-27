@@ -2,6 +2,23 @@
 
 - **General**
   - [Why some of the servers does not work, connect?](#q-why-some-of-the-servers-does-not-work-connect)
+  - [Why ]()
+
+### Q. Does the app/server log VPN data?
+
+The app doesn't log any data that's the reason why it is made open-sourced so enthusiast people can see if I'm not doing something I'm not supposed to do.
+
+Talking about VPN servers, from what I saw OpenVPN servers do not log any data & are created & served in sessions which means after x days whole session is deleted completely. That's why you will see a notification "Refreshing VPN servers" by Gear VPN which is internally it is refetching the expired servers with the new one.
+
+So in short, no your data is not stored & log anywhere. You are safe to browse!
+
+### Q. What is difference between free & paid servers?
+
+If you read the privacy policy, Gear VPN uses servers served by the OpenVPN community which means at the current time the servers are fetched from vpngate.net & vpnbook.com.
+
+The main difference in paid server is the sorting algorithm I use to find the best servers from all of them. It includes calculation based on bandwidth, latency, session time, speed to find the best servers from all of them.
+
+So in short, the paid server is nothing but the best free servers from all of them.
 
 ### Q. Why some of the servers does not work, connect?
 
