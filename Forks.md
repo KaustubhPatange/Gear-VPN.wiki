@@ -1,6 +1,6 @@
 Forks are alternative versions of [Gear VPN](https://play.google.com/store/apps/details?id=com.kpstv.vpn) with different & exclusive servers.
 
-If you want to build or want to partner with me to create your version of VPN based on [Gear VPN](https://play.google.com/store/apps/details?id=com.kpstv.vpn) then contact me at developerkp16@gmail.com.
+If you want to build or want to partner with me to create your version of the app based on [Gear VPN](https://play.google.com/store/apps/details?id=com.kpstv.vpn) then contact me at developerkp16@gmail.com.
 
 ## [Duoton VPN](https://play.google.com/store/apps/details?id=eu.duoton.vpn)
 
